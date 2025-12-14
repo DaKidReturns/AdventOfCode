@@ -68,8 +68,6 @@ int simulateLife(std::vector<std::string>& inputGrid, std::vector<std::string>& 
     // std::cout << cycle << " "<<iter <<std::endl;
     // do no iterate further if no death is going to occur
     while(cycle < iter && noDeath == false){
-        std::cout << "Simulating life On " <<std::endl;
-        printGrid(outputGrid);
         // make inputGrid = ouptut grid
         generateFromOutputGrid(inputGrid,outputGrid);
        
@@ -172,14 +170,9 @@ int main(int argc, char* argv[])
         outputGrid.push_back(raw_data);
 
     }
-    std::cout <<"INPUT GRID" << std::endl;
-    printGrid(inputGrid);
-    std::cout <<"OUPTUT Grid Before process"<<std::endl;
-    printGrid(outputGrid);
-    std::cout<<std::endl;
 
-    // part1Answer = simulateLife(inputGrid,outputGrid,1);
-    // std::cout << "Part 1 Answer: " << part1Answer<<std::endl;
+    part1Answer = simulateLife(inputGrid,outputGrid,1);
+    std::cout << "Part 1 Answer: " << part1Answer<<std::endl;
 
     //1739 is too high
 
