@@ -1,4 +1,5 @@
 **/input*.txt
 **/*.out
 **/*.exe
-2019/**
+2019/
+.vscode/
